@@ -1,0 +1,12 @@
+{
+  "architecture": "CNNBiGRUAttention",
+  "feature_dim": 33,
+  "num_pairs": 7,
+  "sequence_length": 128,
+  "cnn_channels": 32,
+  "hidden_dim": 64,
+  "pair_embedding_dim": 16,
+  "attention_heads": 4,
+  "dropout": 0.2,
+  "num_classes": 3
+}

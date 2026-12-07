@@ -1,0 +1,24 @@
+{
+  "model_version": "colab-export-v1",
+  "architecture": "CNNBiGRUAttention",
+  "pairs": [
+    "EUR/USD",
+    "GBP/USD",
+    "USD/JPY",
+    "AUD/USD",
+    "USD/CAD",
+    "USD/CHF",
+    "NZD/USD"
+  ],
+  "timeframe": "H1",
+  "sequence_length": 128,
+  "training_start": "2015-01-01T00:00:00Z",
+  "training_cutoff": "2025-12-31T23:00:00Z",
+  "feature_missing_policy": "impute_training_mean_and_include_volume_available_flag",
+  "class_order": [
+    "LONG",
+    "NEUTRAL",
+    "SHORT"
+  ],
+  "validation_metrics": {}
+}
